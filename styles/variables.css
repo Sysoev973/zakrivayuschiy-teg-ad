@@ -1,1 +1,48 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+/* Все переменные проекта */
+
+:root {
+  /* Шрифты */
+  --main-font: 'Inter', sans-serif;
+  --accent-font: 'PressStart2P', fantasy;
+
+  /* Насыщенность вариативного шрифта */
+  --main-text-weight: 410;
+  --title-weight: 715;
+
+  /* Цвета */
+  --accent-color: #000;
+  --contour-color: #000;
+  --animation-fill-color: #ff0000;
+  --text-color: #000;
+  --button-text-color: #fff;
+  --button-bg-color: #fff;
+  --card-bg-color: #fff;
+  --label-stroke-color: #fff;
+
+  /* Фон страницы: сетка из полос + вертикальный градиент */
+  --page-background:
+    repeating-linear-gradient(
+      90deg,
+      #d3d3d3 0 2px,
+      transparent 2px 4px
+    ),
+    repeating-linear-gradient(
+      180deg,
+      #d3d3d3 0 2px,
+      transparent 2px 4px
+    ),
+    linear-gradient(180deg, #e7e7e7 0.01%, #1a1a1a 100%);
+
+  /* Размеры */
+  --content-width: clamp(320px, 100%, 700px);
+  --header-padding: clamp(7rem, 5.5rem + 6.25vw, 8.5rem);
+  --card-padding: clamp(1rem, 0.65rem + 1.5vw, 1.5rem);
+  --card-gap: clamp(1.25rem, 0.9rem + 1.5vw, 1.75rem);
+  --cards-gap: clamp(2rem, 1.5rem + 2vw, 3rem);
+
+  /* Кнопки */
+  --button-border: 2px solid var(--accent-color);
+  --button-font-size: clamp(0.875rem, 0.8rem + 0.3vw, 1rem);
+  --save-button-padding: clamp(0.9rem, 0.7rem + 0.8vw, 1.1rem)
+    clamp(1rem, 0.7rem + 1.2vw, 1.5rem);
+}

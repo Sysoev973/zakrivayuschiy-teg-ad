@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,419 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <div class="header__logo">
+        <span class="header__logo-brackets">&lt;/&gt;</span>
+        <h1 class="header__title">закрывающий тег</h1>
+      </div>
+      <p class="header__subtitle">путь длиною в пять спринтов</p>
+    </header>
+
+    <main class="content">
+      <section class="cards">
+        <article class="card">
+          <h2 class="card__title">Начало пути</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_warm"
+              src="./images/card-1.jpg"
+              alt="Первый спринт"
+            />
+            <span class="card__label">старт</span>
+          </div>
+          <p class="card__text">
+            Первый спринт — это как первый шаг в тёмной комнате. Страшно, но
+            интересно: семантика, лейаут, первые свёрстанные страницы и ощущение,
+            что теперь ты понимаешь, из чего состоит интернет.
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Семантика и доступность</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_cool"
+              src="./images/card-2.jpg"
+              alt="Семантическая вёрстка"
+            />
+            <span class="card__label">смысл</span>
+          </div>
+          <p class="card__text">
+            Разметка перестала быть набором div. Заголовки, лендмарки, альтернативные
+            тексты, фокусы и клавиатурная навигация — всё это сделало страницы
+            понятнее и для людей, и для поисковых роботов.
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Адаптивность</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_sepia"
+              src="./images/card-3.jpg"
+              alt="Адаптивная вёрстка"
+            />
+            <span class="card__label">гибкость</span>
+          </div>
+          <p class="card__text">
+            Резиновые сетки, clamp, minmax и медиазапросы научили страницы
+            подстраиваться под любой экран. Оказалось, что «сделать красиво на
+            телефоне» — это отдельное искусство.
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Графика</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_multi"
+              src="./images/card-4.jpg"
+              alt="Векторная графика"
+            />
+            <span class="card__label">форма</span>
+          </div>
+          <p class="card__text">
+            SVG, маски, градиенты и фильтры — целый мир эффектов, который раньше
+            казался магией. Теперь это просто ещё несколько свойств, которые
+            приятно применять.
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Декорирование</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_contrast"
+              src="./images/card-5.jpg"
+              alt="Декоративные эффекты"
+            />
+            <span class="card__label">стиль</span>
+          </div>
+          <p class="card__text">
+            Тени, обводки, текстуры и режимы смешивания превратили аккуратные
+            блоки в живую страницу. Главное — вовремя остановиться и не добавить
+            ещё один градиент «просто потому что можно».
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Анимации</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_blur"
+              src="./images/card-6.jpg"
+              alt="Анимации и переходы"
+            />
+            <span class="card__label">движение</span>
+          </div>
+          <p class="card__text">
+            Переходы и кейфреймы добавили странице характера. Самое приятное —
+            видеть, как элемент откликается на движение курсора, и понимать, что
+            это ты придумал и описал.
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">3D и интерактив</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_invert"
+              src="./images/card-7.jpg"
+              alt="3D-трансформации"
+            />
+            <span class="card__label">объём</span>
+          </div>
+          <p class="card__text">
+            Перспектива, transform-origin и вращение в пространстве — и вот уже
+            плоская карточка переворачивается, как настоящая. А dialog и popover
+            добавили интерактивности без единой строчки лишнего кода.
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Финал</h2>
+          <div class="card__image-wrapper">
+            <img
+              class="card__image card__image_filter_grayscale"
+              src="./images/card-8.jpg"
+              alt="Финальный проект"
+            />
+            <span class="card__label">итог</span>
+          </div>
+          <p class="card__text">
+            Пять спринтов позади. Теперь можно оглянуться и увидеть, сколько
+            всего получилось: от первой строчки разметки до проекта, который не
+            стыдно показать. Закрывающий тег — и вперёд.
+          </p>
+          <div class="card__buttons">
+            <button
+              class="card__icon-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              <svg class="like-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="main-body"
+                    transform="translate(2.4 2.4) scale(0.8)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                  <path
+                    class="core"
+                    transform="translate(7.2 7.2) scale(0.4)"
+                    d="M12 21s-6.7-4.35-9.33-8.02C1.1 10.66 1.66 7.2 4.1 5.66 5.97 4.47 8.4 4.8 9.9 6.33L12 8.47l2.1-2.14c1.5-1.53 3.93-1.86 5.8-.67 2.44 1.54 3 5 1.43 7.32C18.7 16.65 12 21 12 21z"
+                  />
+                </g>
+                <path class="sparks" d="M3 3l2.5 2.5M21 3l-2.5 2.5M3 21l2.5-2.5M21 21l-2.5-2.5" />
+              </svg>
+            </button>
+            <button class="card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <button class="save-button" type="button">
+        <svg class="save-button__icon" aria-hidden="true">
+          <use href="./svg/icons.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+
+    <dialog class="dialog">
+      <div class="dialog__content">
+        <svg class="dialog__icon" aria-hidden="true">
+          <use href="./svg/icons.svg#floppy"></use>
+        </svg>
+        <p class="dialog__text">
+          Это окно — тоже часть пути. Сохраните момент, чтобы потом вспомнить,
+          с чего всё начиналось.
+        </p>
+        <form method="dialog">
+          <button class="dialog__button" type="submit">
+            <span class="button__text">ОК</span>
+          </button>
+        </form>
+      </div>
+    </dialog>
+
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
