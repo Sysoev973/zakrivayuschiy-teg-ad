@@ -1,4 +1,4 @@
-/* Все переменные проекта */
+﻿/* Все переменные проекта */
 
 :root {
   /* Шрифты */
@@ -6,8 +6,8 @@
   --accent-font: 'PressStart2P', fantasy;
 
   /* Насыщенность вариативного шрифта */
-  --main-text-weight: 410;
-  --title-weight: 715;
+  --main-text-weight: 400;
+  --title-weight: 785;
 
   /* Цвета */
   --accent-color: #000;
@@ -46,3 +46,4 @@
   --save-button-padding: clamp(0.9rem, 0.7rem + 0.8vw, 1.1rem)
     clamp(1rem, 0.7rem + 1.2vw, 1.5rem);
 }
+
